@@ -1,5 +1,6 @@
-Amazon EC2 
-***Launch EC2 Instance:***
+Amazon EC2
+ 
+***Launch EC2 Instance:*** 
 
 1. Navigate to the AWS Management Console and search for "EC2".
 2. Click on "Launch Instance" and choose an Amazon Machine Image (AMI) suitable for your requirements.
