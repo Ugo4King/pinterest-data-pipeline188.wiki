@@ -15,3 +15,10 @@
 
 Once your DAGs are configured, trigger DAG runs manually or set up schedule intervals for automatic execution.
 Monitor DAG runs and view logs through the MWAA console.
+
+
+**Create Kinesis Data Stream:**
+
+1. Navigate to the Amazon Kinesis console.
+2. Click on "Create data stream" and specify the stream name, number of shards, etc.
+3. Create the data stream to start ingesting data.
